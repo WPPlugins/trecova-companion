@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "trecova-blocks/faq",
+	"version": "1.0.0",
+	"title": "Trecova FAQ",
+	"category": "trecova-blocks",
+	"description": "Expandable questions and answers, keyboard accessible, with FAQPage structured data for Google.",
+	"keywords": [
+		"faq",
+		"questions",
+		"accordion"
+	],
+	"textdomain": "trecova-companion",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"schema": {
+			"type": "boolean",
+			"default": true
+		},
+		"openFirst": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"editorStyle": "file:./index.css",
+	"render": "file:./render.php"
+}

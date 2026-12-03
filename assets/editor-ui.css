@@ -1,0 +1,43 @@
+/*
+ * Trecova Companion — fenêtre « Choisir une composition » (création d'une page).
+ * Chaque aperçu est présenté dans une carte nettement séparée, avec un titre lisible.
+ * Désactivable : add_filter( 'trecova_companion_pattern_chooser_style', '__return_false' );
+ */
+.editor-start-page-options__modal-content {
+	background: #f0f0f1;
+}
+.editor-start-page-options__modal-content .block-editor-block-patterns-list .block-editor-block-patterns-list__list-item {
+	margin-bottom: 24px;
+	padding: 10px 10px 4px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+	transition: border-color 0.15s, box-shadow 0.15s;
+}
+.editor-start-page-options__modal-content .block-editor-block-patterns-list__list-item:hover,
+.editor-start-page-options__modal-content .block-editor-block-patterns-list__list-item:focus-within {
+	border-color: var(--wp-admin-theme-color, #3858e9);
+	box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #3858e9), 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/* Aperçus de hauteur limitée : les pages longues ne repoussent plus les autres hors de vue. */
+.editor-start-page-options__modal-content .block-editor-block-patterns-list__item .block-editor-block-preview__container {
+	max-height: 380px;
+	overflow: hidden;
+	align-items: flex-start; /* le haut de la page reste visible */
+	border-radius: 6px;
+	border: 1px solid #dcdcde;
+}
+.editor-start-page-options__modal-content .block-editor-block-patterns-list__item-title {
+	padding: 10px 2px 6px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+	color: #1e1e1e;
+	text-align: left;
+}
+@media (prefers-reduced-motion: reduce) {
+	.editor-start-page-options__modal-content .block-editor-block-patterns-list .block-editor-block-patterns-list__list-item {
+		transition: none;
+	}
+}

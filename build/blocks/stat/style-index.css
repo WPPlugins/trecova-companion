@@ -1,0 +1,1 @@
+.trecova-stat{color:inherit;display:flex;flex-direction:column;font-size:.875rem;gap:4px;margin:0}.trecova-stat__value{font-family:var(--trecova-c-heading);font-size:1.75rem;font-weight:700;line-height:1.1}.trecova-stat__label{opacity:.78}.trecova-stat.is-light{color:#fff}.trecova-stat.is-dark{color:var(--trecova-c-ink)}

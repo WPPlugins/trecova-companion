@@ -1,0 +1,70 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "trecova-blocks/service-card",
+	"version": "1.0.0",
+	"title": "Trecova Service card",
+	"category": "trecova-blocks",
+	"description": "Card presenting a service: icon, title, text and descriptive link.",
+	"keywords": [
+		"service",
+		"map",
+		"offer"
+	],
+	"textdomain": "trecova-companion",
+	"attributes": {
+		"icon": {
+			"type": "string",
+			"default": "code"
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"linkText": {
+			"type": "string",
+			"default": ""
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"badge": {
+			"type": "string",
+			"default": ""
+		},
+		"variant": {
+			"type": "string",
+			"enum": [
+				"light",
+				"dark"
+			],
+			"default": "light"
+		},
+		"headingLevel": {
+			"type": "number",
+			"default": 3
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"example": {
+		"attributes": {
+			"icon": "code",
+			"title": "Web & software development",
+			"text": "Custom software, web and mobile applications."
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

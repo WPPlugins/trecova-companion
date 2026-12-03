@@ -1,0 +1,17 @@
+.trecova-stat {
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: .875rem;
+	color: inherit;
+	&__value {
+		font-family: var(--trecova-c-heading);
+		font-size: 1.75rem;
+		font-weight: 700;
+		line-height: 1.1;
+	}
+	&__label { opacity: .78; }
+	&.is-light { color: #fff; }
+	&.is-dark { color: var(--trecova-c-ink); }
+}

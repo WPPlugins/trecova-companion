@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "trecova-blocks/contact-info",
+  "version": "1.0.0",
+  "title": "Trecova Contact details",
+  "category": "trecova-blocks",
+  "description": "Phone, email and address taken from the Trecova settings (a single source to update).",
+  "keywords": [
+    "contact",
+    "phone",
+    "address",
+    "email"
+  ],
+  "textdomain": "trecova-companion",
+  "attributes": {
+    "showPhone": {
+      "type": "boolean",
+      "default": true
+    },
+    "showEmail": {
+      "type": "boolean",
+      "default": true
+    },
+    "showAddress": {
+      "type": "boolean",
+      "default": true
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "cards",
+        "list"
+      ],
+      "default": "cards"
+    }
+  },
+  "supports": {
+    "html": false,
+    "spacing": {
+      "margin": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

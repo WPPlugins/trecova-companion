@@ -1,0 +1,49 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "trecova-blocks/steps",
+	"version": "1.0.0",
+	"title": "Trecova Steps",
+	"category": "trecova-blocks",
+	"description": "Numbered step timeline (method, process). Accessible ordered list.",
+	"keywords": [
+		"steps",
+		"method",
+		"process",
+		"timeline"
+	],
+	"textdomain": "trecova-companion",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"headingLevel": {
+			"type": "number",
+			"default": 3
+		},
+		"layout": {
+			"type": "string",
+			"enum": [
+				"horizontal",
+				"vertical"
+			],
+			"default": "horizontal"
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"editorStyle": "file:./index.css",
+	"render": "file:./render.php"
+}

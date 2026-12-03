@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "trecova-blocks/stat",
+	"version": "1.0.0",
+	"title": "Trecova Key figure",
+	"category": "trecova-blocks",
+	"description": "A highlighted figure and its caption.",
+	"keywords": [
+		"figure",
+		"statistic",
+		"kpi"
+	],
+	"textdomain": "trecova-companion",
+	"attributes": {
+		"value": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"tone": {
+			"type": "string",
+			"enum": [
+				"auto",
+				"light",
+				"dark"
+			],
+			"default": "auto"
+		}
+	},
+	"supports": {
+		"html": false,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

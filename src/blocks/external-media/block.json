@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "trecova-blocks/external-media",
+	"version": "1.0.0",
+	"title": "Trecova Video or map (with consent)",
+	"category": "trecova-blocks",
+	"description": "YouTube, Vimeo, Dailymotion, Google Maps or OpenStreetMap loaded only when the visitor clicks (GDPR).",
+	"keywords": [ "video", "youtube", "map", "maps", "gdpr" ],
+	"textdomain": "trecova-companion",
+	"attributes": {
+		"url": { "type": "string", "default": "" },
+		"title": { "type": "string", "default": "" },
+		"ratio": { "type": "string", "default": "16/9" },
+		"caption": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ], "spacing": { "margin": true } },
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}

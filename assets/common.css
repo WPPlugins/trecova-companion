@@ -1,0 +1,24 @@
+/* Trecova Companion — styles communs (fonctionnent avec ou sans le thème Trecova).
+   Les couleurs reprennent les préréglages du thème quand ils existent. */
+:root{
+  --trecova-c-ink:var(--wp--preset--color--ink,#0E1626);
+  --trecova-c-ink-2:var(--wp--preset--color--ink-2,#18233A);
+  --trecova-c-paper:var(--wp--preset--color--paper,#F5F3EE);
+  --trecova-c-white:var(--wp--preset--color--white,#fff);
+  --trecova-c-line:var(--wp--preset--color--line,#E3DFD6);
+  --trecova-c-muted:var(--wp--preset--color--muted,#5A6375);
+  --trecova-c-accent:var(--wp--preset--color--accent,#2E5BFF);
+  --trecova-c-accent-soft:var(--wp--preset--color--accent-soft,#E7ECFF);
+  --trecova-c-signal:var(--wp--preset--color--signal,#FF7A45);
+  --trecova-c-heading:var(--trecova-heading-font,inherit);
+  --trecova-c-accent-on-dark:color-mix(in srgb,var(--trecova-c-accent) 40%,#fff);
+}
+.screen-reader-text,.trecova-sr{border:0;clip:rect(1px,1px,1px,1px);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important}
+.trecova-svg{display:block;flex:none}
+.trecova-b-heading{font-family:var(--trecova-c-heading)}
+.trecova-service,.trecova-cta,.trecova-faq,.trecova-faq *,.trecova-contact,.trecova-contact *,.trecova-steps,.trecova-steps *,.trecova-embed,.trecova-embed *,.trecova-consent,.trecova-consent *{box-sizing:border-box}
+/* Boutons : jamais soulignés, même dans un contenu où les liens le sont. */
+.trecova-cta a.trecova-cta__btn{text-decoration:none}
+/* Bloc « Intégrer » natif remplacé par l'espace réservé : on neutralise le ratio du thème. */
+.wp-block-embed__wrapper:has(> .trecova-embed)::before{content:none!important;display:none!important}
+.wp-has-aspect-ratio .wp-block-embed__wrapper:has(> .trecova-embed){position:static}

@@ -1,0 +1,66 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "trecova-blocks/cta",
+	"version": "1.0.0",
+	"title": "Trecova Call to action",
+	"category": "trecova-blocks",
+	"description": "Conversion box: title, text and button (optional ad conversion tracking).",
+	"keywords": [
+		"cta",
+		"contact",
+		"quote",
+		"button",
+		"conversion"
+	],
+	"textdomain": "trecova-companion",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonText": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"variant": {
+			"type": "string",
+			"enum": [
+				"dark",
+				"accent",
+				"light"
+			],
+			"default": "dark"
+		},
+		"headingLevel": {
+			"type": "number",
+			"default": 2
+		},
+		"trackConversion": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"wide",
+			"full"
+		],
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

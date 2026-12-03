@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "trecova-blocks/breadcrumb",
+  "version": "1.0.1",
+  "title": "Trecova Breadcrumb",
+  "category": "trecova-blocks",
+  "description": "Accessible breadcrumb (secondary navigation) with BreadcrumbList structured data. Hidden on the front page.",
+  "keywords": [
+    "trail",
+    "breadcrumb",
+    "navigation"
+  ],
+  "textdomain": "trecova-companion",
+  "attributes": {
+    "homeLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "tone": {
+      "type": "string",
+      "enum": [
+        "light",
+        "dark"
+      ],
+      "default": "light"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide"
+    ],
+    "spacing": {
+      "margin": true
+    }
+  },
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}
